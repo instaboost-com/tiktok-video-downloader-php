@@ -12,7 +12,7 @@
 
 **Part of the Instaboost Tools collection:**
 - **TikTok Downloader (PHP)** (you are here)
-- [TikTok Downloader (Node.js)](https://github.com/mikesmith-ge/tiktok-video-downloader-nodejs)
+- [TikTok Downloader (Node.js)](https://github.com/instaboost-com/tiktok-video-downloader-nodejs)
 
 ## ✨ Features
 
@@ -38,7 +38,7 @@ use Instaboost\Tools\TikTokDownloader;
 
 ### Option 2: Clone Repository
 ```bash
-git clone https://github.com/mikesmith-ge/tiktok-video-downloader-php.git
+git clone https://github.com/instaboost-com/tiktok-video-downloader-php.git
 cd tiktok-video-downloader-php
 ```
 
@@ -172,29 +172,20 @@ This is a **basic scraper** with several important limitations:
 
 ### 🚀 Need More?
 
-**For production use cases, bypassing rate limits, accessing analytics, removing watermarks, or building commercial applications**, we recommend using a professional API solution:
+This tool only downloads public media. If you want to grow a TikTok account (followers, likes and views), that is what **[Instaboost](https://instaboost.com/tiktok)** does.
 
-👉 **[Instaboost TikTok Tools](https://instaboost.ge/en/tiktok)** – Enterprise-grade TikTok API with:
-- ✅ Unlimited rate limits
-- ✅ Video download without watermarks
-- ✅ Full analytics (likes, shares, comments, views)
-- ✅ Trending videos and hashtag tracking
-- ✅ User profile analytics
-- ✅ 99.9% uptime SLA
-- ✅ Dedicated support
-
-[**Learn more →**](https://instaboost.ge)
+[**Learn more →**](https://instaboost.com/)
 
 ## 🔄 Related Projects
 
 Looking for other social media tools?
 
-- **[Instagram Downloader (PHP)](https://github.com/mikesmith-ge/instagram-media-downloader-php)** – Extract Instagram media
-- **[Instagram Downloader (Python)](https://github.com/mikesmith-ge/instagram-media-downloader-python)** – Python version
-- **[TikTok Downloader (Node.js)](https://github.com/mikesmith-ge/tiktok-video-downloader-nodejs)** – JavaScript/Node.js version
-- **[YouTube Shorts Downloader (Python)](https://github.com/mikesmith-ge/youtube-shorts-downloader-python)** – Download YouTube Shorts
-- **[YouTube Shorts Downloader (PHP)](https://github.com/mikesmith-ge/youtube-shorts-downloader-php)** – YouTube in PHP
-- **[YouTube Shorts Downloader (Node.js)](https://github.com/mikesmith-ge/youtube-shorts-downloader-nodejs)** – YouTube in JavaScript
+- **[Instagram Downloader (PHP)](https://github.com/instaboost-com/instagram-media-downloader-php)** – Extract Instagram media
+- **[Instagram Downloader (Python)](https://github.com/instaboost-com/instagram-media-downloader-python)** – Python version
+- **[TikTok Downloader (Node.js)](https://github.com/instaboost-com/tiktok-video-downloader-nodejs)** – JavaScript/Node.js version
+- **[YouTube Shorts Downloader (Python)](https://github.com/instaboost-com/youtube-shorts-downloader-python)** – Download YouTube Shorts
+- **[YouTube Shorts Downloader (PHP)](https://github.com/instaboost-com/youtube-shorts-downloader-php)** – YouTube in PHP
+- **[YouTube Shorts Downloader (Node.js)](https://github.com/instaboost-com/youtube-shorts-downloader-nodejs)** – YouTube in JavaScript
 - More tools coming soon!
 
 ## 📄 License
@@ -213,7 +204,7 @@ This tool is for **educational purposes only**. Scraping TikTok may violate thei
 
 - 🐛 **Found a bug?** [Open an issue](../../issues)
 - 💡 **Have a suggestion?** [Start a discussion](../../discussions)
-- 🚀 **Need enterprise features?** [Visit Instaboost](https://instaboost.ge/en)
+- 🚀 **Want to grow your account?** [Visit Instaboost](https://instaboost.com/)
 
 ---
 
